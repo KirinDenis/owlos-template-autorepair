@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <rect width="800" height="600" fill="#13161e"/>
+  <rect x="12" y="12" width="776" height="576" rx="4" fill="none" stroke="#f97316" stroke-width="2" stroke-dasharray="12,6"/>
+  <rect x="260" y="200" width="280" height="200" rx="4" fill="#1c1f2b"/>
+  <path d="M360 265 l40-40 40 40M400 225 v100" stroke="#f97316" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <text x="400" y="440" font-family="Inter,Arial,sans-serif" font-size="22" fill="#f97316" text-anchor="middle" font-weight="700">FOTO: MECHANIK PRI PRÁCI</text>
+  <text x="400" y="472" font-family="Inter,Arial,sans-serif" font-size="15" fill="#8892a4" text-anchor="middle">Mechanik pracuje pod kapotou auta</text>
+  <text x="400" y="498" font-family="Inter,Arial,sans-serif" font-size="13" fill="#555e72" text-anchor="middle">800 × 600 px</text>
+</svg>

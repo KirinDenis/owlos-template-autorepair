@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <meta name="description" content="AutoServis Novák Trenčín — spoľahlivý autoservis pre všetky značky. Výmena oleja, pneuservis, STK príprava, brzdy, klimatizácia. Zavolajte +421 911 000 000.">
+  <meta name="keywords" content="autoservis Trenčín, pneuservis Trenčín, STK príprava, výmena oleja, oprava auta Trenčín, servis áut">
+  <!-- TODO: Replace "AutoServis Novák" with the actual business name -->
+  <meta name="author" content="AutoServis Novák">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://example.sk/autoservis/">
+  <meta name="theme-color" content="#f97316">
+  <meta property="og:title" content="AutoServis Novák Trenčín — Spoľahlivý autoservis">
+  <meta property="og:description" content="Autoservis pre všetky značky. Pneuservis, STK príprava, výmena oleja, klimatizácia. Trenčín.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://example.sk/autoservis/">
+  <meta property="og:image" content="https://example.sk/autoservis/images/og-image.jpg">
+  <meta property="og:locale" content="sk_SK">
+  <meta property="og:site_name" content="AutoServis Novák Trenčín">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="AutoServis Novák Trenčín">
+  <meta name="twitter:description" content="Spoľahlivý autoservis pre všetky značky v Trenčíne.">
+  <title>AutoServis Novák Trenčín — Spoľahlivý autoservis pre všetky značky</title>
+  <link rel="stylesheet" href="fonts/fonts.css">
+  <link rel="stylesheet" href="css/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": ["AutoRepair", "LocalBusiness"],
+    "name": "AutoServis Novák",
+    "description": "Spoľahlivý autoservis pre všetky značky automobilov v Trenčíne. Pneuservis, STK príprava, výmena oleja, klimatizácia, diagnostika.",
+    "url": "https://example.sk/autoservis/",
+    "telephone": "+421911000000",
+    "email": "info@autoservis-trencin.sk",
+    "image": "https://example.sk/autoservis/images/og-image.jpg",
+    "priceRange": "€€",
+    "currenciesAccepted": "EUR",
+    "paymentAccepted": "Hotovosť, Platobná karta",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Priemyselná 12",
+      "addressLocality": "Trenčín",
+      "postalCode": "911 01",
+      "addressCountry": "SK"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": "48.8918",
+      "longitude": "18.0440"
+    },
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday"], "opens": "08:00", "closes": "17:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Friday", "opens": "08:00", "closes": "16:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "08:00", "closes": "12:00" }
+    ],
+    "areaServed": "Trenčín",
+    "employee": { "@type": "Person", "name": "Martin Novák", "jobTitle": "Majiteľ a hlavný mechanik" }
+  }
+  </script>
+</head>
+<body>
+
+  <!-- Demo disclaimer — remove this block when deploying as a real website -->
+  <div id="owlos-demo-banner">
+    <span>⚠️ This is a <strong>template demo</strong> — not a real website. Replace all placeholder content before going live.</span>
+    <button id="owlos-demo-ok">Got it</button>
+  </div>
+
+  <div class="page-loader" aria-hidden="true">
+    <div class="loader-brand">
+      <div class="loader-icon">
+        <svg viewBox="0 0 32 32" fill="none"><rect width="32" height="32" rx="7" fill="#f97316"/><path d="M22.5 8.5a4.5 4.5 0 0 0-4.24 6.01l-7.37 7.37a1.5 1.5 0 1 0 2.12 2.12l7.37-7.37A4.5 4.5 0 1 0 22.5 8.5zm0 6a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3z" fill="#fff"/></svg>
+      </div>
+      <div class="loader-bar"></div>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="navbar" role="navigation" aria-label="Hlavná navigácia">
+    <div class="container">
+      <a href="index.html" class="nav-logo">
+        <div class="nav-logo-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+        </div>
+        AutoServis <span>Novák</span>
+      </a>
+
+      <div class="nav-links">
+        <a href="index.html" class="active">Domov</a>
+        <a href="sluzby.html">Služby</a>
+        <a href="kontakt.html">Kontakt</a>
+        <a href="tel:+421911000000" class="nav-phone">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          +421 911 000 000
+        </a>
+      </div>
+
+      <div class="lang-switcher">
+        <a href="index.html" class="lang-active" hreflang="sk">SK</a>
+        <span class="lang-sep">|</span>
+        <a href="index-en.html" hreflang="en">EN</a>
+      </div>
+
+      <button class="hamburger" aria-label="Otvoriť menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="nav-overlay"></div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero" id="hero">
+    <div class="hero-bg" aria-hidden="true"></div>
+    <div class="container">
+      <div class="hero-content">
+        <span class="hero-label">Trenčín — Priemyselná 12</span>
+        <h1>Váš spoľahlivý<br><em>autoservis</em> v Trenčíne</h1>
+        <p class="hero-sub">Opravujeme všetky značky. Rýchlo, poctivo a za férové ceny.<br>Pneuservis, STK príprava, výmena oleja a ďalšie služby.</p>
+        <div class="hero-cta">
+          <a href="tel:+421911000000" class="btn btn-phone">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            +421 911 000 000
+          </a>
+          <a href="kontakt.html" class="btn btn-outline">Objednať termín</a>
+          <span class="hero-note">Volajte Pondelok – Piatok 8:00–17:00</span>
+        </div>
+        <div class="hero-badges">
+          <div class="hero-badge">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+            STK príprava
+          </div>
+          <div class="hero-badge">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/></svg>
+            Pneuservis
+          </div>
+          <div class="hero-badge">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+            Diagnostika
+          </div>
+          <div class="hero-badge">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a5 5 0 0 0-5 5c0 5 5 13 5 13s5-8 5-13a5 5 0 0 0-5-5z"/></svg>
+            Všetky značky
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats -->
+  <div class="stats-bar">
+    <div class="container">
+      <div class="stat-item animate-on-scroll">
+        <div class="stat-num">15+</div>
+        <div class="stat-label">Rokov skúseností</div>
+      </div>
+      <div class="stat-item animate-on-scroll stagger-1">
+        <div class="stat-num">50+</div>
+        <div class="stat-label">Značiek automobilov</div>
+      </div>
+      <div class="stat-item animate-on-scroll stagger-2">
+        <div class="stat-num">2 000+</div>
+        <div class="stat-label">Spokojných zákazníkov</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Services -->
+  <section class="section" id="sluzby">
+    <div class="container">
+      <span class="section-label animate-on-scroll">Naše služby</span>
+      <h2 class="section-title animate-on-scroll">Čo u nás nájdete</h2>
+      <p class="section-desc animate-on-scroll">Ceny sú orientačné a aktualizované priamo z ceníka. Presná cena závisí od stavu vozidla.</p>
+      <!-- Cards rendered by sheets.js -->
+      <div class="services-grid" id="services-cards"></div>
+      <div style="text-align:center; margin-top:36px;" class="animate-on-scroll">
+        <a href="sluzby.html" class="btn btn-outline">Zobraziť všetky služby a ceny</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pneuservis promo -->
+  <section class="section-sm" id="pneuservis">
+    <div class="container">
+      <div class="pneuservis-banner animate-on-scroll" id="promo-banner">
+        <div class="pneuservis-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/></svg>
+        </div>
+        <div class="pneuservis-body">
+          <span class="pneuservis-tag">Sezónna akcia</span>
+          <h3 class="promo-title">Jarný pneuservis 2026</h3>
+          <p class="promo-desc">Prezutie + vyváženie všetkých kolies od 40 €. Rezervujte si termín včas — kapacity sú obmedzené!</p>
+        </div>
+        <div class="pneuservis-cta">
+          <a href="kontakt.html" class="btn btn-primary">Rezervovať termín</a>
+          <p class="pneuservis-validity promo-validity">Platí do: 30.06.2026</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why us -->
+  <section class="section" style="background:var(--surface); border-top:1px solid var(--border); border-bottom:1px solid var(--border);">
+    <div class="container">
+      <span class="section-label animate-on-scroll">Prečo si vybrať nás</span>
+      <h2 class="section-title animate-on-scroll">Férový servis bez prekvapení</h2>
+      <div class="why-grid" style="margin-top:40px;">
+        <div class="why-card animate-on-scroll">
+          <div class="why-num">01</div>
+          <div class="why-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+          </div>
+          <h3>Rýchle termíny</h3>
+          <p>Väčšinu bežných opráv zvládneme ešte v deň objednávky. Bez dlhého čakania.</p>
+        </div>
+        <div class="why-card animate-on-scroll stagger-1">
+          <div class="why-num">02</div>
+          <div class="why-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <h3>Záruka na prácu</h3>
+          <p>Na všetky opravy poskytujeme záručnú dobu. Pracujeme len s originálnymi a certifikovanými dielmi.</p>
+        </div>
+        <div class="why-card animate-on-scroll stagger-2">
+          <div class="why-num">03</div>
+          <div class="why-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+          </div>
+          <h3>Férové ceny</h3>
+          <p>Cenu vždy schválite pred začatím práce. Žiadne skryté poplatky ani nepríjemné prekvapenia na faktúre.</p>
+        </div>
+        <div class="why-card animate-on-scroll stagger-3">
+          <div class="why-num">04</div>
+          <div class="why-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+          </div>
+          <h3>Skúsený tím</h3>
+          <p>Viac ako 15 rokov skúseností s opravami všetkých značiek. Osobný prístup od majiteľa.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section class="section" id="galeria">
+    <div class="container">
+      <span class="section-label animate-on-scroll">Naša dielňa</span>
+      <h2 class="section-title animate-on-scroll">Pozrite sa k nám</h2>
+      <div class="gallery-grid" style="margin-top:40px;">
+        <div class="gallery-item animate-on-scroll">
+          <img src="images/workshop.svg" alt="Overview of the auto repair workshop" loading="lazy">
+        </div>
+        <div class="gallery-item animate-on-scroll stagger-1">
+          <img src="images/mechanic-work.svg" alt="Mechanic at work" loading="lazy">
+        </div>
+        <div class="gallery-item animate-on-scroll stagger-2">
+          <img src="images/tools.svg" alt="Professional tools" loading="lazy">
+        </div>
+        <div class="gallery-item animate-on-scroll stagger-3">
+          <img src="images/team.svg" alt="Auto repair team" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Hours & Contact -->
+  <section class="section" style="background:var(--surface); border-top:1px solid var(--border);" id="hodiny">
+    <div class="container">
+      <span class="section-label animate-on-scroll">Otváracie hodiny a kontakt</span>
+      <h2 class="section-title animate-on-scroll">Kedy nás nájdete</h2>
+      <div class="hours-contact-grid" style="margin-top:40px;">
+        <div class="animate-on-scroll">
+          <!-- Rendered by sheets.js -->
+          <div id="hours-table"></div>
+        </div>
+        <div class="animate-on-scroll stagger-1">
+          <div class="contact-info-box">
+            <h3>Kontakt</h3>
+            <div class="contact-info-item">
+              <div class="contact-info-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </div>
+              <div>
+                <div class="contact-info-label">Telefón</div>
+                <div class="contact-info-val"><a href="tel:+421911000000">+421 911 000 000</a></div>
+              </div>
+            </div>
+            <div class="contact-info-item">
+              <div class="contact-info-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              </div>
+              <div>
+                <div class="contact-info-label">Email</div>
+                <div class="contact-info-val"><a href="mailto:info@autoservis-trencin.sk">info@autoservis-trencin.sk</a></div>
+              </div>
+            </div>
+            <div class="contact-info-item">
+              <div class="contact-info-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div>
+                <div class="contact-info-label">Adresa</div>
+                <div class="contact-info-val">Priemyselná 12, 911 01 Trenčín</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Map -->
+  <div class="map-wrap">
+    <!-- Replace with real Google Maps iframe:
+         https://maps.google.com → Share → Embed a map → Copy HTML
+         <iframe src="..." width="100%" height="380" style="border:0;" allowfullscreen loading="lazy"></iframe>
+    -->
+    <div class="map-placeholder">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+      <p><strong>Priemyselná 12, 911 01 Trenčín</strong></p>
+      <p>Vložte tu embed kód z Google Maps</p>
+      <code>Google Maps → Zdieľať → Vložiť mapu</code>
+    </div>
+  </div>
+
+  <!-- CTA -->
+  <section class="cta-section">
+    <div class="container">
+      <h2 class="animate-on-scroll">Potrebujete opraviť auto?</h2>
+      <p class="animate-on-scroll">Zavolajte nám alebo pošlite správu — odpovieme do 2 hodín.</p>
+      <div class="cta-btns animate-on-scroll">
+        <a href="tel:+421911000000" class="btn btn-phone">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          +421 911 000 000
+        </a>
+        <a href="kontakt.html" class="btn btn-outline">Napísať správu</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo" style="margin-bottom:12px;">
+            <div class="nav-logo-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+            </div>
+            AutoServis <span>Novák</span>
+          </a>
+          <p>Spoľahlivý autoservis pre všetky značky v Trenčíne. Poctivá práca za férové ceny od roku 2010.</p>
+          <a href="tel:+421911000000" class="footer-phone-link">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            +421 911 000 000
+          </a>
+        </div>
+        <div>
+          <h4>Navigácia</h4>
+          <div class="footer-links">
+            <a href="index.html">Domov</a>
+            <a href="sluzby.html">Služby a ceny</a>
+            <a href="kontakt.html">Kontakt</a>
+            <a href="kontakt.html">Objednávka</a>
+          </div>
+        </div>
+        <div>
+          <h4>Otváracie hodiny</h4>
+          <ul class="footer-hours-list">
+            <li><span class="fh-day">Po – Št</span><span class="fh-time">08:00 – 17:00</span></li>
+            <li><span class="fh-day">Piatok</span><span class="fh-time">08:00 – 16:00</span></li>
+            <li><span class="fh-day">Sobota</span><span class="fh-time">08:00 – 12:00</span></li>
+            <li><span class="fh-day">Nedeľa</span><span class="fh-closed">Zatvorené</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <!-- TODO: Replace with your company name and year -->
+        <p class="footer-copy">© 2026 Your Company Name. All rights reserved.</p>
+        <p class="footer-copy" style="margin-top:4px;font-size:11px;opacity:.6;">Designed with ♥ by <a href="https://owlos.sk" target="_blank" rel="noopener">owlos.sk</a></p>
+        <div class="footer-legal">
+          <a href="ochrana-udajov.html">Ochrana osobných údajov</a>
+          <a href="podmienky.html">Podmienky</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/sheets.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    /* Demo banner dismissal — localStorage persists across page reloads */
+    (function () {
+      var KEY = 'owlos-demo-dismissed';
+      var banner = document.getElementById('owlos-demo-banner');
+      if (!banner) return;
+      if (localStorage.getItem(KEY)) { banner.remove(); return; }
+      document.getElementById('owlos-demo-ok').addEventListener('click', function () {
+        banner.remove();
+        localStorage.setItem(KEY, '1');
+      });
+    }());
+  </script>
+</body>
+</html>
